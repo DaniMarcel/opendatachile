@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js
+.next/
+out/
+
+# Environment & Local
+.env
+.env*.local
+.vercel
+
+# Logs & OS
+*.log
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts

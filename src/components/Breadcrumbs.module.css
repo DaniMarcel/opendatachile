@@ -1,0 +1,30 @@
+.nav {
+  margin-bottom: var(--space-4);
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.sep {
+  color: var(--ink-subtle);
+}
+
+.current {
+  color: var(--navy);
+  font-weight: 600;
+}

@@ -1,0 +1,27 @@
+{
+  "name": "opendatachile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portal Maestro de Datos Abiertos de Chile: 16 regiones, 346 comunas, Red de Salud y Urgencias MINSAL DEIS y catálogo oficial datos.gob.cl",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "snapshot:update": "node scripts/update-snapshots.mjs"
+  },
+  "dependencies": {
+    "next": "15.5.31",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20.18.0"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.0.0",
+  "ecosystem": "OpenDataChile",
+  "updatedAt": "2026-12-30",
+  "owner": "DaniMarcel",
+  "portals": [
+    {
+      "id": "opendatachile",
+      "role": "hub",
+      "name": "OpenDataChile",
+      "tagline": "Portal Maestro de Datos Abiertos de Chile",
+      "description": "Espina territorial de 16 regiones y 346 comunas, Red Nacional de Salud y Urgencias MINSAL DEIS (5.449 centros vigentes y 784 urgencias) y catálogo oficial datos.gob.cl.",
+      "repo": "DaniMarcel/opendatachile",
+      "githubUrl": "https://github.com/DaniMarcel/opendatachile",
+      "defaultUrl": "https://opendatachile.vercel.app",
+      "envVar": "NEXT_PUBLIC_SITE_URL",
+      "vercelDeployUrl": "https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FDaniMarcel%2Fopendatachile&project-name=opendatachile&repository-name=opendatachile",
+      "comunaRouteTemplate": "/comuna/{slug}",
+      "regionRouteTemplate": "/region/{slug}",
+      "officialSources": [
+        "MINSAL DEIS (datos.gob.cl)",
+        "datos.gob.cl CKAN",
+        "SUBDERE / BCN CUT 346 Comunas",
+        "Banco Central de Chile (vía mindicador.cl)",
+        "Centro Sismológico Nacional y Feriados (vía Boostr)"
+      ],
+      "keyMetrics": "16 regiones · 346 comunas · 5.449 centros DEIS · 3.182+ datasets"
+    },
+    {
+      "id": "indicadorchile",
+      "role": "vertical",
+      "name": "IndicadorChile",
+      "tagline": "Indicadores Económicos y Calculadoras Laborales/Tributarias 2027",
+      "description": "Valor oficial de la UF, UTM, Dólar Observado, Euro e IPC junto a calculadoras de Boleta de Honorarios 2027 (retención 16%), Sueldo Líquido, Finiquito y 61 divisas en CLP.",
+      "repo": "DaniMarcel/indicadorchile",
+      "githubUrl": "https://github.com/DaniMarcel/indicadorchile",
+      "defaultUrl": "https://indicadorchile.vercel.app",
+      "envVar": "NEXT_PUBLIC_PORTAL_INDICADORES_URL",
+      "vercelDeployUrl": "https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FDaniMarcel%2Findicadorchile&project-name=indicadorchile&repository-name=indicadorchile",
+      "comunaRouteTemplate": null,
+      "regionRouteTemplate": null,
+      "officialSources": [
+        "Banco Central de Chile (mindicador.cl)",
+        "Boostr Economy (IPC vigente)",
+        "Gael Cloud (61 divisas)",
+        "SII / DT tablas legales 2027"
+      ],
+      "keyMetrics": "UF · UTM · USD · IPC · Boleta 16% 2027 · Sueldo Líquido"
+    },
+    {
+      "id": "bencinahoy-chile",
+      "role": "vertical",
+      "name": "BencinaHoy Chile",
+      "tagline": "Precios de Combustibles CNE y Permiso de Circulación SII",
+      "description": "Comparador en vivo de precios de bencina 93, 95, 97, diésel y parafina en más de 1.800 estaciones CNE y consulta de tasación fiscal y Permiso de Circulación SII para 81.700+ vehículos.",
+      "repo": "DaniMarcel/bencinahoy-chile",
+      "githubUrl": "https://github.com/DaniMarcel/bencinahoy-chile",
+      "defaultUrl": "https://bencinahoy-chile.vercel.app",
+      "envVar": "NEXT_PUBLIC_PORTAL_BENCINA_URL",
+      "vercelDeployUrl": "https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FDaniMarcel%2Fbencinahoy-chile&project-name=bencinahoy-chile&repository-name=bencinahoy-chile",
+      "comunaRouteTemplate": "/comuna/{slug}",
+      "regionRouteTemplate": "/region/{slug}",
+      "officialSources": [
+        "CNE Bencina en Línea (api.bencinaenlinea.cl)",
+        "SII Tasación Fiscal de Vehículos (liv2026.xlsx)"
+      ],
+      "keyMetrics": "1.821 estaciones · 314 comunas · 81.709 tasaciones SII"
+    },
+    {
+      "id": "alertachile",
+      "role": "vertical",
+      "name": "AlertaChile",
+      "tagline": "Sismos Hoy, Feriados 2027, Clima DMC y Calidad del Aire",
+      "description": "Monitor ciudadano en tiempo real con sismos del Centro Sismológico Nacional y USGS, calendario oficial de feriados 2027, condiciones climáticas DMC y calidad del aire MP2.5/MP10 por comuna.",
+      "repo": "DaniMarcel/alertachile",
+      "githubUrl": "https://github.com/DaniMarcel/alertachile",
+      "defaultUrl": "https://alertachile.vercel.app",
+      "envVar": "NEXT_PUBLIC_PORTAL_ALERTA_URL",
+      "vercelDeployUrl": "https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FDaniMarcel%2Falertachile&project-name=alertachile&repository-name=alertachile",
+      "comunaRouteTemplate": "/comuna/{slug}",
+      "regionRouteTemplate": "/region/{slug}",
+      "officialSources": [
+        "CSN Sismos y Feriados 2027 (Boostr / Gael)",
+        "USGS Earthquake Catalog",
+        "DMC Clima y Open-Meteo Calidad del Aire"
+      ],
+      "keyMetrics": "Sismos CSN + USGS · Feriados 2027 · Calidad del Aire 346 comunas"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "updatedAt": "2026-12-30T23:35:24.051Z",
+  "economia": {
+    "fecha": "2026-12-30T22:00:00.000Z",
+    "uf": {
+      "valor": 41670.46,
+      "fecha": "2026-12-30T03:00:00.000Z"
+    },
+    "dolar": {
+      "valor": 1021.95,
+      "fecha": "2026-12-30T03:00:00.000Z"
+    },
+    "utm": {
+      "valor": 72802,
+      "fecha": "2026-12-01T03:00:00.000Z"
+    },
+    "euro": {
+      "valor": 1086.83,
+      "fecha": "2026-12-30T03:00:00.000Z"
+    },
+    "ipc": {
+      "valor": 0.6,
+      "fecha": "2026-11-01"
+    },
+    "sourceName": "Banco Central de Chile (vía mindicador.cl y Boostr)",
+    "sourceUrl": "https://mindicador.cl/api"
+  },
+  "ultimoSismo": {
+    "date": "2026-12-30",
+    "hour": "20:09:15",
+    "place": "105 km al este de Copiapó",
+    "magnitude": 3.5,
+    "depth": "106 km",
+    "latitude": -27.5,
+    "longitude": -69.28,
+    "infoUrl": "https://sismologia.cl/sismicidad/informes/2026/12/400297.html",
+    "sourceName": "Centro Sismológico Nacional (vía Boostr)",
+    "sourceUrl": "https://api.boostr.cl/earthquakes/recent.json"
+  },
+  "proximoFeriado": {
+    "date": "2027-01-01",
+    "title": "Año Nuevo",
+    "type": "Civil",
+    "inalienable": true,
+    "extra": "Civil e Irrenunciable",
+    "totalFeriados2027": 17,
+    "sourceName": "Feriados Legales de Chile 2027 (vía Boostr)",
+    "sourceUrl": "https://api.boostr.cl/holidays/2027.json"
+  },
+  "feriados2027": [
+    {
+      "date": "2027-01-01",
+      "title": "Año Nuevo",
+      "type": "Civil",
+      "inalienable": true,
+      "extra": "Civil e Irrenunciable"
+    },
+    {
+      "date": "2027-03-26",
+      "title": "Viernes Santo",
+      "type": "Civil",
+      "inalienable": false,
+      "extra": "Civil"
+    },
+    {
+      "date": "2027-03-27",
+      "title": "Sábado Santo",
+      "type": "Civil",
+      "inalienable": false,
+      "extra": "Civil"
+    },
+    {
+      "date": "2027-05-01",
+      "title": "Día Nacional del Trabajo",
+      "type": "Civil",
+      "inalienable": true,
+      "extra": "Civil e Irrenunciable"
+    },
+    {
+      "date": "2027-05-21",
+      "title": "Día de las Glorias Navales",
+      "type": "Civil",
+      "inalienable": false,
+      "extra": "Civil"
+    },
+    {
+      "date": "2027-06-21",
+      "title": "Día Nacional de los Pueblos Indígenas",
+      "type": "Civil",
+      "inalienable": false,
+      "extra": "Civil"
+    },
+    {
+      "date": "2027-06-28",
+      "title": "San Pedro y San Pablo",
+      "type": "Civil",
+      "inalienable": false,
+      "extra": "Civil"
+    },
+    {
+      "date": "2027-07-16",
+      "title": "Día de la Virgen del Carmen",
+      "type": "Civil",
+      "inalienable": false,
+      "extra": "Civil"
+    },
+    {
+      "date": "2027-08-15",
+      "title": "Asunción de la Virgen",
+      "type": "Civil",
+      "inalienable": false,
+      "extra": "Civil"
+    },
+    {
+      "date": "2027-09-17",
+      "title": "Feriado Adicional Fiestas Patrias",
+      "type": "Civil",
+      "inalienable": false,
+      "extra": "Civil"
+    },
+    {
+      "date": "2027-09-18",
+      "title": "Independencia Nacional",
+      "type": "Civil",
+      "inalienable": true,
+      "extra": "Civil e Irrenunciable"
+    },
+    {
+      "date": "2027-09-19",
+      "title": "Día de las Glorias del Ejército",
+      "type": "Civil",
+      "inalienable": true,
+      "extra": "Civil e Irrenunciable"
+    },
+    {
+      "date": "2027-10-11",
+      "title": "Encuentro de Dos Mundos",
+      "type": "Civil",
+      "inalienable": false,
+      "extra": "Civil"
+    },
+    {
+      "date": "2027-10-31",
+      "title": "Día de las Iglesias Evangélicas y Protestantes",
+      "type": "Civil",
+      "inalienable": false,
+      "extra": "Civil"
+    },
+    {
+      "date": "2027-11-01",
+      "title": "Día de Todos los Santos",
+      "type": "Civil",
+      "inalienable": false,
+      "extra": "Civil"
+    },
+    {
+      "date": "2027-12-08",
+      "title": "Inmaculada Concepción",
+      "type": "Civil",
+      "inalienable": false,
+      "extra": "Civil"
+    },
+    {
+      "date": "2027-12-25",
+      "title": "Navidad",
+      "type": "Civil",
+      "inalienable": true,
+      "extra": "Civil e Irrenunciable"
+    }
+  ]
+}

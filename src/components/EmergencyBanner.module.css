@@ -1,0 +1,63 @@
+.banner {
+  background: var(--status-urgent-bg);
+  border: 1px solid var(--status-urgent-border);
+  border-left: 4px solid var(--terracotta);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.15rem;
+  margin-bottom: var(--space-6);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.text {
+  font-size: 0.92rem;
+  color: var(--ink);
+  margin: 0;
+}
+
+.title {
+  font-weight: 700;
+  color: var(--status-urgent-fg);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.phoneBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.42rem 0.85rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-data);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.samu {
+  background: var(--terracotta);
+  color: #ffffff;
+}
+
+.samu:hover {
+  background: var(--terracotta-dark);
+  color: #ffffff;
+}
+
+.saludResponde {
+  background: var(--bg-surface);
+  color: var(--navy);
+  border: 1px solid var(--navy);
+}
+
+.saludResponde:hover {
+  background: var(--navy);
+  color: #ffffff;
+}

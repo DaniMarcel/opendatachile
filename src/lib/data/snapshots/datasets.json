@@ -1,0 +1,617 @@
+{
+  "updatedAt": "2026-12-30T23:35:23.644Z",
+  "sourceName": "Portal de Datos Abiertos del Estado de Chile (datos.gob.cl CKAN)",
+  "sourceUrl": "https://datos.gob.cl/dataset",
+  "apiUrl": "https://datos.gob.cl/api/3/action/package_search?rows=30&sort=metadata_modified%20desc",
+  "totalCatalogCount": 3188,
+  "datasets": [
+    {
+      "id": "1362a371-4ef5-4ce4-9ad7-15ebf4ab9d34",
+      "slug": "ejecucion-presupuestaria-a-noviembre-de-2026-del-gobierno-central-fet-incendios",
+      "title": "Ejecución Presupuestaria a Noviembre de 2026 del Gobierno Central - FET Incendios",
+      "organization": "Dirección de Presupuestos",
+      "organizationSlug": "direccion_de_presupuestos",
+      "notes": "Información de Ejecución Presupuestaria a Noviembre de 2026 del Gobierno Central, presentada en reportes a nivel Nacional, Partida, Capítulo y Programa con datos originados en el Sistema de Información de Administración Presupuestaria del S",
+      "metadataModified": "2026-12-30T23:33:53.690217",
+      "numResources": 5,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "2026",
+        "Dipres",
+        "Ejecución",
+        "Noviembre",
+        "Presupuestaria"
+      ],
+      "url": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-noviembre-de-2026-del-gobierno-central-fet-incendios",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "67af8a21-9be3-4b14-a445-1d107476006c",
+      "slug": "ejecucion-presupuestaria-a-noviembre-de-2026-del-gobierno-central-ley-regular",
+      "title": "Ejecución Presupuestaria a Noviembre de 2026 del Gobierno Central - Ley Regular",
+      "organization": "Dirección de Presupuestos",
+      "organizationSlug": "direccion_de_presupuestos",
+      "notes": "Información de Ejecución Presupuestaria a Noviembre de 2026 del Gobierno Central, presentada en reportes a nivel Nacional, Partida, Capítulo y Programa con datos originados en el Sistema de Información de Administración Presupuestaria del S",
+      "metadataModified": "2026-12-30T23:32:57.096139",
+      "numResources": 5,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "2026",
+        "Dipres",
+        "Ejecución",
+        "Noviembre",
+        "Presupuestaria"
+      ],
+      "url": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-noviembre-de-2026-del-gobierno-central-ley-regular",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "910ae378-cad2-435c-9c76-395b0b514d03",
+      "slug": "ejecucion-presupuestaria-a-noviembre-de-2026-del-gobierno-central-total",
+      "title": "Ejecución Presupuestaria a Noviembre de 2026 del Gobierno Central - Total",
+      "organization": "Dirección de Presupuestos",
+      "organizationSlug": "direccion_de_presupuestos",
+      "notes": "Información de Ejecución Presupuestaria a Noviembre de 2026 del Gobierno Central, presentada en reportes a nivel Nacional, Partida, Capítulo y Programa con datos originados en el Sistema de Información de Administración Presupuestaria del S",
+      "metadataModified": "2026-12-30T23:32:25.910703",
+      "numResources": 5,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "2026",
+        "Dipres",
+        "Ejecución",
+        "Noviembre",
+        "Presupuestaria"
+      ],
+      "url": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-a-noviembre-de-2026-del-gobierno-central-total",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "bf9c12ba-4d43-4c3b-9ae0-00692c314f8d",
+      "slug": "ley-de-presupuestos-inicial-y-vigente-a-noviembre-de-2026-del-gobierno-central-fet-incendios",
+      "title": "Ley de Presupuestos Inicial y Vigente a Noviembre de 2026 del Gobierno Central - FET Incendios",
+      "organization": "Dirección de Presupuestos",
+      "organizationSlug": "direccion_de_presupuestos",
+      "notes": "Información de Ley de Presupuestos Inicial y Vigente a Noviembre de 2026 del Gobierno Central, presentada en reportes a nivel Nacional, Partida, Capítulo y Programa con datos originados en el Sistema de Información de Administración Presupu",
+      "metadataModified": "2026-12-30T23:31:14.741491",
+      "numResources": 5,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "2026",
+        "Dipres",
+        "Ley",
+        "Noviembre",
+        "Presupuestos"
+      ],
+      "url": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-noviembre-de-2026-del-gobierno-central-fet-incendios",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "a0b02755-fe93-4c14-8fa3-8a115236b78f",
+      "slug": "ley-de-presupuestos-inicial-y-vigente-a-noviembre-de-2026-del-gobierno-central-ley-regular",
+      "title": "Ley de Presupuestos Inicial y Vigente a Noviembre de 2026 del Gobierno Central - Ley Regular",
+      "organization": "Dirección de Presupuestos",
+      "organizationSlug": "direccion_de_presupuestos",
+      "notes": "Información de Ley de Presupuestos Inicial y Vigente a Noviembre de 2026 del Gobierno Central, presentada en reportes a nivel Nacional, Partida, Capítulo y Programa con datos originados en el Sistema de Información de Administración Presupu",
+      "metadataModified": "2026-12-30T23:30:52.353758",
+      "numResources": 5,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "2026",
+        "Dipres",
+        "Ley",
+        "Noviembre",
+        "Presupuestos"
+      ],
+      "url": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-noviembre-de-2026-del-gobierno-central-ley-regular",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "4899dce9-7c80-4910-bf5a-c06788f925ee",
+      "slug": "ley-de-presupuestos-inicial-y-vigente-a-noviembre-de-2026-del-gobierno-central-total",
+      "title": "Ley de Presupuestos Inicial y Vigente a Noviembre de 2026 del Gobierno Central - Total",
+      "organization": "Dirección de Presupuestos",
+      "organizationSlug": "direccion_de_presupuestos",
+      "notes": "Información de Ley de Presupuestos Inicial y Vigente a Noviembre de 2026 del Gobierno Central, presentada en reportes a nivel Nacional, Partida, Capítulo y Programa con datos originados en el Sistema de Información de Administración Presupu",
+      "metadataModified": "2026-12-30T23:30:33.280653",
+      "numResources": 5,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "2026",
+        "Dipres",
+        "Ley",
+        "Noviembre",
+        "Presupuestos"
+      ],
+      "url": "https://datos.gob.cl/dataset/ley-de-presupuestos-inicial-y-vigente-a-noviembre-de-2026-del-gobierno-central-total",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "c3bbd6df-4fc1-4acc-9794-416da262a0d2",
+      "slug": "ejecucion-presupuestaria-de-iniciativas-de-inversion-acumulado-2026-fet-incendios",
+      "title": "Ejecución Presupuestaria de Iniciativas de Inversión Acumulado 2026 - FET Incendios",
+      "organization": "Dirección de Presupuestos",
+      "organizationSlug": "direccion_de_presupuestos",
+      "notes": "Información de Ejecución Presupuestaria de Iniciativas de Inversión Acumulado del Sector Gobierno Central desagregado por Partida, Capitulo, Programa y Localización Geográfica de destino, considerando monto acumulado de Identificado y Deven",
+      "metadataModified": "2026-12-30T23:13:19.545519",
+      "numResources": 11,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "2026",
+        "Dipres",
+        "iniciativas",
+        "inversión"
+      ],
+      "url": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-de-iniciativas-de-inversion-acumulado-2026-fet-incendios",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "38568a52-613d-405e-87e0-9fa7784d7bf6",
+      "slug": "ejecucion-presupuestaria-de-iniciativas-de-inversion-acumulado-2026-ley-regular",
+      "title": "Ejecución Presupuestaria de Iniciativas de Inversión Acumulado 2026 - Ley Regular",
+      "organization": "Dirección de Presupuestos",
+      "organizationSlug": "direccion_de_presupuestos",
+      "notes": "Información de Ejecución Presupuestaria de Iniciativas de Inversión Acumulado del Sector Gobierno Central desagregado por Partida, Capitulo, Programa y Localización Geográfica de destino, considerando monto acumulado de Identificado y Deven",
+      "metadataModified": "2026-12-30T23:11:50.795664",
+      "numResources": 22,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "2026",
+        "Dipres",
+        "Iniciativas",
+        "inversión"
+      ],
+      "url": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-de-iniciativas-de-inversion-acumulado-2026-ley-regular",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "4d2ef1b2-474e-4cf6-b9dc-fa306929d718",
+      "slug": "ejecucion-presupuestaria-de-iniciativas-de-inversion-acumulado-2026-total",
+      "title": "Ejecución Presupuestaria de Iniciativas de Inversión Acumulado 2026 - Total",
+      "organization": "Dirección de Presupuestos",
+      "organizationSlug": "direccion_de_presupuestos",
+      "notes": "Información de Ejecución Presupuestaria de Iniciativas de Inversión Acumulado del Sector Gobierno Central desagregado por Partida, Capitulo, Programa y Localización Geográfica de destino, considerando monto acumulado de Identificado y Deven",
+      "metadataModified": "2026-12-30T23:10:08.687144",
+      "numResources": 22,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "2026",
+        "Dipres",
+        "iniciativas",
+        "inversión"
+      ],
+      "url": "https://datos.gob.cl/dataset/ejecucion-presupuestaria-de-iniciativas-de-inversion-acumulado-2026-total",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "319ec8b6-741f-4ec0-bbd9-6efc3944459f",
+      "slug": "recepciones-finales-de-obras-ano-2026",
+      "title": "Recepciones Finales de Obras - Año 2026",
+      "organization": "Municipalidad de La Reina",
+      "organizationSlug": "municipalidad_de_la_reina",
+      "notes": "Estadísticas DOM de Recepciones Finales",
+      "metadataModified": "2026-12-30T16:49:36.635454",
+      "numResources": 11,
+      "formats": [
+        "XLSX"
+      ],
+      "tags": [
+        "Recepciones Finales"
+      ],
+      "url": "https://datos.gob.cl/dataset/recepciones-finales-de-obras-ano-2026",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "a9cf6760-883c-419a-92e7-468afbaeef7f",
+      "slug": "estadisticas-de-edificacion-ano-2026",
+      "title": "Estadísticas de Edificación - Año 2026",
+      "organization": "Municipalidad de La Reina",
+      "organizationSlug": "municipalidad_de_la_reina",
+      "notes": "Estadísticas DOM de permisos de edificación",
+      "metadataModified": "2026-12-30T16:30:38.599162",
+      "numResources": 11,
+      "formats": [
+        "XLSX"
+      ],
+      "tags": [
+        "Anteproyectos",
+        "Permisos Obra Menor",
+        "Permisos de Edificación"
+      ],
+      "url": "https://datos.gob.cl/dataset/estadisticas-de-edificacion-ano-2026",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "544ad403-762e-4ec1-8b86-fa5fed8f19b9",
+      "slug": "calidad-de-aguas-de-la-cuenca-del-rio-maipo",
+      "title": "Calidad de las Aguas de la Cuenca del Río Maipo",
+      "organization": "Subsecretaría del Medio Ambiente",
+      "organizationSlug": "subsecretaria_del_medio_ambiente",
+      "notes": "Este repositorio contiene los datos de calidad de agua de la cuenca del Rio Maipo asociados a el estado del Rio Mapocho dada la contingencia con la minera Los Bronces. **Fuente**: DGAAnglo AmericanMMA - DGA · Red de Control NSCAMMA - DGA · ",
+      "metadataModified": "2026-12-30T13:32:00.625942",
+      "numResources": 1,
+      "formats": [
+        "XLSX"
+      ],
+      "tags": [
+        "Datos abiertos"
+      ],
+      "url": "https://datos.gob.cl/dataset/calidad-de-aguas-de-la-cuenca-del-rio-maipo",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "d6dbe787-3df5-40f1-908c-838731796e7c",
+      "slug": "lugares-de-carga-de-tarjeta-bip-_retail",
+      "title": "Lugares de carga de tarjeta bip!_Retail",
+      "organization": "Empresa de Transporte de Pasajeros Metro S.A.",
+      "organizationSlug": "metro-de-santiago",
+      "notes": "Son locales pertenecientes a Cadenas de Supermercados, Farmacias u otro tipo de comercio, donde se puede realizar carga de la tarjeta bip!",
+      "metadataModified": "2026-12-30T11:35:01.353000",
+      "numResources": 1,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "Retail"
+      ],
+      "url": "https://datos.gob.cl/dataset/lugares-de-carga-de-tarjeta-bip-_retail",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "ece613a1-d6ac-447a-a7ae-f6c93357851d",
+      "slug": "lugares-de-carga-de-tarjeta-bip-_centros-bip-estandar-normal",
+      "title": "Lugares de carga de tarjeta bip!_Centros bip! Estándar Normal",
+      "organization": "Empresa de Transporte de Pasajeros Metro S.A.",
+      "organizationSlug": "metro-de-santiago",
+      "notes": "Ubicación de los lugares de carga de tarjeta bip!, denominados Centros bip! Estándar Normal, informando: código, entidad, dirección, comuna y horario de atención. Los Centros bip! Estándar Normal de las Redes Serviestado y Servipag, tienen ",
+      "metadataModified": "2026-12-30T11:34:26.754442",
+      "numResources": 1,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "PCMAV EN"
+      ],
+      "url": "https://datos.gob.cl/dataset/lugares-de-carga-de-tarjeta-bip-_centros-bip-estandar-normal",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "9c32ce52-f2b3-46f1-8720-e03188d0608c",
+      "slug": "lugares-de-carga-de-tarjeta-bip-_centros-bip-alto-estandar",
+      "title": "Lugares de carga de tarjeta bip!_Centros bip! Alto Estándar",
+      "organization": "Empresa de Transporte de Pasajeros Metro S.A.",
+      "organizationSlug": "metro-de-santiago",
+      "notes": "Ubicación de los lugares de carga de tarjeta bip!, denominados Centros bip! Alto Estándar, informando código, entidad, dirección, comuna y horario de atención. Los Centros bip! Alto Estándar tienen el siguiente horario de atención:- Lunes a",
+      "metadataModified": "2026-12-30T11:33:11.710048",
+      "numResources": 1,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "PCMAV AE"
+      ],
+      "url": "https://datos.gob.cl/dataset/lugares-de-carga-de-tarjeta-bip-_centros-bip-alto-estandar",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "90791ab0-5a62-4a07-8bb9-251df7b1d858",
+      "slug": "lugares-de-carga-de-tarjeta-bip-_puntos-bip",
+      "title": "Lugares de carga de tarjeta bip!_Puntos bip!",
+      "organization": "Empresa de Transporte de Pasajeros Metro S.A.",
+      "organizationSlug": "metro-de-santiago",
+      "notes": "Ubicación lugares de carga de la tarjeta bip! denominados Puntos bip!, código, entidad, nombre de fantasía, dirección, comuna, horario de atención referencial, georreferenciación. Los Puntos bip! tienen un horario referencial. Los servicios",
+      "metadataModified": "2026-12-30T11:32:35.297853",
+      "numResources": 1,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "Puntos bip"
+      ],
+      "url": "https://datos.gob.cl/dataset/lugares-de-carga-de-tarjeta-bip-_puntos-bip",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "71a3f5bc-9742-4b76-8f4f-d07291123bf4",
+      "slug": "lugares-de-carga-de-tarjeta-bip-_-estaciones-de-metro",
+      "title": "Lugares de carga de tarjeta bip!_ Estaciones de Metro",
+      "organization": "Empresa de Transporte de Pasajeros Metro S.A.",
+      "organizationSlug": "metro-de-santiago",
+      "notes": "Se presenta listado de las Estaciones de Metro en la Región Metropolitana.",
+      "metadataModified": "2026-12-30T11:31:55.125152",
+      "numResources": 1,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "Estaciones de Metro"
+      ],
+      "url": "https://datos.gob.cl/dataset/lugares-de-carga-de-tarjeta-bip-_-estaciones-de-metro",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "433332bf-1433-4cac-b8b2-39bf94240265",
+      "slug": "lugares-de-carga-de-tarjeta-bip-_aeropuerto",
+      "title": "Lugares de carga de tarjeta bip!_Aeropuerto",
+      "organization": "Empresa de Transporte de Pasajeros Metro S.A.",
+      "organizationSlug": "metro-de-santiago",
+      "notes": "Ubicación de los lugares de carga de tarjeta bip!, mediante maquinas de carga, denominado Aeropuerto, ubicados en el sector Internacional, Nacional e Intermodal, informando: código, entidad, nombre, dirección, comuna y horario de atención. ",
+      "metadataModified": "2026-12-30T11:31:13.265345",
+      "numResources": 1,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "AEROPUERTO"
+      ],
+      "url": "https://datos.gob.cl/dataset/lugares-de-carga-de-tarjeta-bip-_aeropuerto",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "1352aea2-dd82-4311-bd8d-099f922a3426",
+      "slug": "registros-de-patentes",
+      "title": "Registros de Patentes",
+      "organization": "Instituto Nacional de Propiedad Industrial",
+      "organizationSlug": "instituto_nacional_de_propiedad_industrial",
+      "notes": "Registros de patentes",
+      "metadataModified": "2026-12-30T10:39:11.566498",
+      "numResources": 18,
+      "formats": [
+        "XLSX"
+      ],
+      "tags": [
+        "Patente",
+        "Patente registrada",
+        "Patentes",
+        "Patentes registradas",
+        "Registared patents"
+      ],
+      "url": "https://datos.gob.cl/dataset/registros-de-patentes",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "14d2cbaf-8160-4c14-aeab-4c595662f660",
+      "slug": "solicitudes-de-patentes",
+      "title": "Solicitudes de Patentes",
+      "organization": "Instituto Nacional de Propiedad Industrial",
+      "organizationSlug": "instituto_nacional_de_propiedad_industrial",
+      "notes": "Solicitudes de patentes",
+      "metadataModified": "2026-12-30T10:37:05.757689",
+      "numResources": 20,
+      "formats": [
+        "XLSX"
+      ],
+      "tags": [
+        "Patent",
+        "Patent application",
+        "Patente",
+        "Patentes",
+        "Patents"
+      ],
+      "url": "https://datos.gob.cl/dataset/solicitudes-de-patentes",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "89c07955-e3a6-4519-b4cf-49e5d63fb95c",
+      "slug": "registros-de-marcas",
+      "title": "Registros de Marcas",
+      "organization": "Instituto Nacional de Propiedad Industrial",
+      "organizationSlug": "instituto_nacional_de_propiedad_industrial",
+      "notes": "Marcas aceptadas a registro.",
+      "metadataModified": "2026-12-30T10:35:42.928602",
+      "numResources": 30,
+      "formats": [
+        "XLSX"
+      ],
+      "tags": [
+        "Marca",
+        "Marca registrada",
+        "Marcas registradas",
+        "Registered Trademark",
+        "Registered Tradmarks"
+      ],
+      "url": "https://datos.gob.cl/dataset/registros-de-marcas",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "12b2ceda-7feb-46aa-8e53-755c47f25551",
+      "slug": "solicitudes-de-marcas",
+      "title": "Solicitudes de Marcas",
+      "organization": "Instituto Nacional de Propiedad Industrial",
+      "organizationSlug": "instituto_nacional_de_propiedad_industrial",
+      "notes": "Solicitudes de Marcas",
+      "metadataModified": "2026-12-30T10:28:57.127476",
+      "numResources": 37,
+      "formats": [
+        "XLSX"
+      ],
+      "tags": [
+        "Marca",
+        "Marcas",
+        "Solicitud de marca",
+        "Solicitudes de marcas",
+        "Trademark application"
+      ],
+      "url": "https://datos.gob.cl/dataset/solicitudes-de-marcas",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "606ef5bb-11d1-475b-b69f-b980da5757f4",
+      "slug": "atenciones-de-urgencia-causas-respiratorias",
+      "title": "Atenciones de urgencias de causas respiratorias por semana epidemiológica",
+      "organization": "Ministerio de Salud",
+      "organizationSlug": "ministerio_de_salud",
+      "notes": "Este conjunto de datos contiene los totales de consultas y hospitalizaciones por causa respiratoria provenientes del Sistema de Atención Diaria de Urgencias (SADU) por establecimiento de salud, semana epidemiológica y grupo de edad. Se cons",
+      "metadataModified": "2026-12-30T03:01:52.712450",
+      "numResources": 2,
+      "formats": [
+        "PARQUET",
+        "XLSX"
+      ],
+      "tags": [
+        "Atenciones de Urgencia",
+        "DEIS",
+        "Salud",
+        "Urgencias"
+      ],
+      "url": "https://datos.gob.cl/dataset/atenciones-de-urgencia-causas-respiratorias",
+      "license": "Creative Commons Non-Commercial (Any)"
+    },
+    {
+      "id": "3bf4cf7c-f638-4735-9a01-f65faae4beca",
+      "slug": "establecimientos-de-salud-vigentes",
+      "title": "Establecimientos de Salud",
+      "organization": "Ministerio de Salud",
+      "organizationSlug": "ministerio_de_salud",
+      "notes": "Este conjunto de datos contiene todos los establecimientos de Salud. Un establecimiento de Salud corresponde a una estructura organizada pública o privada, que posee un lugar, recursos humanos, financieros y materiales, para proporcionar to",
+      "metadataModified": "2026-12-30T02:00:20.225811",
+      "numResources": 2,
+      "formats": [
+        "CSV",
+        "PDF"
+      ],
+      "tags": [
+        "DEIS",
+        "Establecimientos de salud",
+        "Salud"
+      ],
+      "url": "https://datos.gob.cl/dataset/establecimientos-de-salud-vigentes",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "1c2811cd-13a4-4406-b20d-cda1544b65d0",
+      "slug": "defunciones-por-semana-epidemiologica",
+      "title": "Defunciones por Semana Epidemiológica, Sexo, Grupo de Edad y Región",
+      "organization": "Ministerio de Salud",
+      "organizationSlug": "ministerio_de_salud",
+      "notes": "Conjunto de datos que presenta el número de defunciones observadas (todas las causas) agregadas por semana epidemiológica, según año estadístico, sexo, grupo de edad y región de residencia habitual. La información es registrada por el Regis",
+      "metadataModified": "2026-12-30T01:01:02.755466",
+      "numResources": 2,
+      "formats": [
+        "XLSX",
+        "CSV"
+      ],
+      "tags": [
+        "defunciones",
+        "minsal",
+        "semana"
+      ],
+      "url": "https://datos.gob.cl/dataset/defunciones-por-semana-epidemiologica",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "724f6ce4-d611-499e-9d92-ad5df716e554",
+      "slug": "documentacion-normativa",
+      "title": "Documentación normativa",
+      "organization": "Subsecretaría del Medio Ambiente",
+      "organizationSlug": "subsecretaria_del_medio_ambiente",
+      "notes": "Contiene las normas asociadas a la construcción del repositorio ambiental de Calidad de las Aguas de la Cuenca del Río Maipo.",
+      "metadataModified": "2026-12-30T01:00:08.707547",
+      "numResources": 2,
+      "formats": [
+        "PDF"
+      ],
+      "tags": [
+        "Datos abiertos"
+      ],
+      "url": "https://datos.gob.cl/dataset/documentacion-normativa",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "ecc12522-896c-4cf9-a1a1-00cfa4f8ac63",
+      "slug": "capas-geograficas",
+      "title": "Capas geográficas",
+      "organization": "Subsecretaría del Medio Ambiente",
+      "organizationSlug": "subsecretaria_del_medio_ambiente",
+      "notes": "Capas geográficas de las estaciones de monitoreo, y de las áreas de vigilancia.",
+      "metadataModified": "2026-12-30T01:00:08.699932",
+      "numResources": 2,
+      "formats": [
+        "GEOJSON"
+      ],
+      "tags": [
+        "Datos abiertos"
+      ],
+      "url": "https://datos.gob.cl/dataset/capas-geograficas",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "7d599449-3f3f-41dc-90d8-a5058f5a9ae3",
+      "slug": "seguimiento-bid-sgd",
+      "title": "Seguimiento BID - SGD",
+      "organization": "Secretaría de Gobierno Digital",
+      "organizationSlug": "division-de-gobierno-digital",
+      "notes": "Datos de productos para verificar el cumplimiento de las metas asociadas a la operación de préstamo del BID para la transformación digital del Estado de Chile.",
+      "metadataModified": "2026-12-29T20:56:53.303254",
+      "numResources": 55,
+      "formats": [
+        "URL",
+        "CSV"
+      ],
+      "tags": [
+        "BID",
+        "estadisticas"
+      ],
+      "url": "https://datos.gob.cl/dataset/seguimiento-bid-sgd",
+      "license": "Creative Commons CCZero"
+    },
+    {
+      "id": "19be5287-5ba3-48e2-8610-67a50de179b9",
+      "slug": "permisos-de-circulacion-mes-de-noviembre-de-2026",
+      "title": "Permisos de Circulación mes de Noviembre de 2026",
+      "organization": "Municipalidad de Frutillar",
+      "organizationSlug": "municipalidad_de_frutillar",
+      "notes": "Planilla de cálculo Excel con registro de Permisos de Circulación correspondiente al mes de noviembre del año 2026.",
+      "metadataModified": "2026-12-29T12:51:04.817137",
+      "numResources": 1,
+      "formats": [
+        "XLSX"
+      ],
+      "tags": [
+        "FRUTILLAR",
+        "PCV",
+        "PERMISOS DE CIRCULACION"
+      ],
+      "url": "https://datos.gob.cl/dataset/permisos-de-circulacion-mes-de-noviembre-de-2026",
+      "license": "Open Data Commons Public Domain Dedication and License (PDDL)"
+    },
+    {
+      "id": "d4646b7f-0d2e-4567-b6fa-932b1a6bb3f3",
+      "slug": "precios-consumidor2",
+      "title": "Precios al Consumidor",
+      "organization": "Oficina de Estudios y Políticas Agrarias",
+      "organizationSlug": "oficina_de_estudios_y_politicas_agrarias",
+      "notes": "Conjuntos de datos de Precios al Consumidor de los principales alimentos de la canasta familiar que son capturados en supermercados, ferias libres, carnicerías y panaderías del país, localizados en las regiones de Arica y Parinacota, Coquim",
+      "metadataModified": "2026-12-29T02:05:22.135402",
+      "numResources": 19,
+      "formats": [
+        "CSV"
+      ],
+      "tags": [
+        "Comercio",
+        "Consumidor",
+        "Precios",
+        "Tendencias de Mercado"
+      ],
+      "url": "https://datos.gob.cl/dataset/precios-consumidor2",
+      "license": "Creative Commons Attribution"
+    }
+  ]
+}
